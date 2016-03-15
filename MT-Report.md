@@ -60,7 +60,7 @@ The Arduino Microcontroller will contain three files; the main .ino file, as wel
 
 
 **Bill of Material**  
-![](http://postimg.org/image/a8z4nbwdp/)
+![](http://s14.postimg.org/3va1k2rht/image.png)
 
 All parts appearing on the Bill of Material are available either through Amazon or MicroCenter.  
 
