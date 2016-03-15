@@ -67,18 +67,18 @@ All parts appearing on the Bill of Material are available either through Amazon 
 
 **Component Design**  
 Conceptual Wiring Schematic  
-
+![](http://s13.postimg.org/kkx12v07b/image.png)
 
 Formal Wiring Diagram  
- 
+ ![](http://s7.postimg.org/c83ihduln/image.png)
 
 **System Integration**  
 This section starts with a video demonstration of the final product for comprehensibility purposes. The content that follows the video demonstrates different aspects of system integration leading to the final product.  
 Final Test: Temp and Humidity Sensor with LCD Output ( Video Link here https://youtu.be/5WzdSsYUWKo )  
-
+![](http://s21.postimg.org/m045ptp3r/image.png)
 
 Putting the Components Together: The Physical Board Setup  
- 
+![](http://s30.postimg.org/ov8pgp8ip/image.png)
 
 Putting the Components Together: The Software Setup  
  
