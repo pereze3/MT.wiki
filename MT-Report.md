@@ -58,16 +58,16 @@ The OSEPP combination sensor chip shall be capable of bidirectional single-bus s
 The Arduino Microcontroller will contain three files; the main .ino file, as well as a header file and a cpp file. The Arduino will utilize unidirectional serial communication with the LCD, and bidirectional signaling with the combination sensor.  
 ![](http://s23.postimg.org/tkkjeznhn/image.png)
 
+
 **Bill of Material**  
-
-
+![](http://postimg.org/image/a8z4nbwdp/)
 
 All parts appearing on the Bill of Material are available either through Amazon or MicroCenter.  
 
 
 **Component Design**  
 Conceptual Wiring Schematic  
- 
+
 
 Formal Wiring Diagram  
  
