@@ -81,19 +81,17 @@ Putting the Components Together: The Physical Board Setup
 ![](http://s30.postimg.org/ov8pgp8ip/image.png)
 
 Putting the Components Together: The Software Setup  
- 
- 
-Putting the Components Together: The Software Setup  
- 
-
+![](http://s27.postimg.org/lht41ten7/image.png)
+![](http://s15.postimg.org/5g9exyry3/image.png)
 
 Putting the Components Together: The Software Setup  
- 
+![](http://s12.postimg.org/a6rhle60t/image.png)
 
-
-
+Putting the Components Together: The Software Setup  
+![](http://s10.postimg.org/45z6zhgex/image.png)
 
 Preliminary Testing: Validating the Combination Sensor Data  
+![](http://s12.postimg.org/q1fkmr9j1/image.png)
  
 Testing: Observations and Watch List Items  
 Overall the compilation of all associated hardware and software for this embedded system did not pose insurmountable hurdles, however, there are a number of small attention items that need to be disclosed;  
