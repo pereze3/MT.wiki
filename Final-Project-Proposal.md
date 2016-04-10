@@ -25,9 +25,10 @@ Power: In terms of running power, 9VDC supply power to the Arduino board, and th
 
 Physical Size/Weight: Both the transmitter and receiver assemblies themselves occupy a small footprint, no more than that of a single circuit array board.
  
- 
+These technical specifications are from the product description on Amazon.com; 
  
 TX Technical Specifications: 
+
 Receiver module parameters 
 
 1.Product Model: MX-05V 
