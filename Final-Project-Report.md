@@ -1,7 +1,7 @@
-**Final Report** 
+**Final Report**  
 04/25/16
 
-**ECE 387 – Final Project** 
+**ECE 387 – Final Project**  
 **Arduino Uno based Wireless Transmitter/Receiver Embedded System**
 - (2) Arduino Uno Microcontroller
 - MX-FS-03V/MX-05V 433 Mhz RF Transmitter Link Kit- OSEPP Temperature/Humidity Sensor
