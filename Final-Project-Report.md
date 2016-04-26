@@ -1,8 +1,9 @@
 **Final Report**
-02/25/16
+04/25/16
 
-ECE 387 – Final Project
-Arduino Uno based Wireless Transmitter/Receiver Embedded System
+**ECE 387 – Final Project**
+
+**Arduino Uno based Wireless Transmitter/Receiver Embedded System**
 - (2) Arduino Uno Microcontroller
 - MX-FS-03V/MX-05V 433 Mhz RF Transmitter Link Kit- OSEPP Temperature/Humidity Sensor
 - Parallax Liquid Crystal Display
@@ -29,7 +30,7 @@ _• Bill of Material: Detailed bill of material with cost and availability data
 _• Component Design: Details the hardware and wiring of the integrated sensor and LCD setup, showing all major devices and associated interconnections._
 _• System Integration: Details regarding putting the components together, including resident applicable code and potential testing/bug issues that may occur._
 
-_**Requirements**_
+**Requirements**
  _Name: Combination Temperature/Humidity Sensor Chip and LCD Integration to an Arduino Uno Microcontroller._
  _Purpose: To successfully integrate an OSEPP combination temperature and humidity sensor chip with an Arduino Uno Microcontroller and send the output to a LCD._
  _Inputs: Sensor chip data input signal to Arduino._
@@ -49,6 +50,11 @@ _ This specification is written for development of an integrated OSEPP combinati
  _The Parallax Serial LCD shall be a 2 line 16 per line display, contain clear 40-pixel character support, provide command-via-serial backlight feature, provide eight user-definable custom characters, contain a built in piezospeaker, and have an adjustable baud rate selector._
  _The Parallax Serial LCD shall communicate with the microcontroller via a baud rate selectable single wire serial communication. The single wire serial communication shall include the following commands in the command set; screen on, screen off, backlight on, backlight off, cursor movements, line feed, form feed, carriage return and play note._
  _The Arduino Uno Microcontroller shall contain an ATmega328 Processor, operate at a 16MHz clock, utilize a 7-12 VDC power supply, utilize 14 configurable digital inputs/outputs, utilize 6 configurable analog inputs/outputs, and have onboard 32KB flash memory. The Microcontroller shall be capable of serial communication via transmit and receive pins integral to the main circuit board. The Microcontroller shall have onboard digital outputs capable of Pulse Width Modulation. _
+
+**Individual Components**
+
+
+
 
 **Architecture**
  The Arduino Microcontroller will contain three files; the main .ino file, as well as a header file and a cpp file. The Arduino will utilize unidirectional serial communication with the LCD, and bidirectional signaling with the combination sensor.
