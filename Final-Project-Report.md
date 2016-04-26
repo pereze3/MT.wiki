@@ -51,9 +51,10 @@ _ This specification is written for development of an integrated OSEPP combinati
 
 **Individual Components**  
 ![](http://s31.postimg.org/nc3q24k8r/Picture1.png)
+![](http://s31.postimg.org/xeii4uz5n/Picture2.png)
 
 **Architecture**
- The Arduino Microcontroller will contain three files; the main .ino file, as well as a header file and a cpp file. The Arduino will utilize unidirectional serial communication with the LCD, and bidirectional signaling with the combination sensor.
+ 
 
 
 Bill of Material
