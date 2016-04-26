@@ -56,18 +56,18 @@ _ This specification is written for development of an integrated OSEPP combinati
 **Architecture**  
 ![](http://s31.postimg.org/kj5x4cuij/Picture3.png)  
 ![](http://s31.postimg.org/clg3gg6m3/Picture4.png)  
+
 ![](http://s31.postimg.org/gf9jplny3/Picture5.png)  
 
-Bill of Material  
+**Bill of Material**  
 ![](http://s31.postimg.org/wh7hi8y9n/Picture6.png)  
 All parts appearing on the Bill of Material are available either through Amazon or MicroCenter.  
 
-Component Design (Wiring Diagrams/Schematics)  
+**Component Design** (Wiring Diagrams/Schematics)  
 ![](http://s31.postimg.org/ct8bqp6yj/Picture7.png)  
 ![](http://s31.postimg.org/4z7q5az5n/Picture8.png)  
 
-
-System Integration  
+**System Integration**  
 This section starts with a video demonstration of the final product for comprehensibility purposes. The content that follows the video demonstrates different aspects of system integration leading to the final product.  
  Final Test: Temp and Humidity Sensor with LCD Output ( Video Link here https://youtu.be/5WzdSsYUWKo )
 
