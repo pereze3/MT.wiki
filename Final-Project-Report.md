@@ -7,8 +7,7 @@
 - MX-FS-03V/MX-05V 433 Mhz RF Transmitter Link Kit- OSEPP Temperature/Humidity Sensor
 - Parallax Liquid Crystal Display
 
-**Contents**
-
+**Contents**  
 - Report Statement
 - Requirements
 - Specification
@@ -20,7 +19,7 @@
 - **Added Value**
 - References 
 
-**Report Statement**
+**Report Statement**  
 _This report details the means and methods for integrating an OSEPP Combination Temperature/Humidity Sensor with a Parallax 2X16 Serial LCD hosted by an Arduino Uno Microcontroller; _
 _• Requirements: Detailing the requirements of an infrared receiver, to include; Name, Purpose, Inputs, Outputs, Functions, Performance, Manufacturing Cost, Power, Physical Size/Weight_
 _• Specification: Writing the specification for development of an integrated combination temperature and humidity sensor with an auxiliary LCD, which provides a more precise description of the system while not implying specific system architecture but serves as and produces an input to system architecture. This specification may include functional and non-functional elements, and may be executable or in mathematical form of proofs._
@@ -29,7 +28,7 @@ _• Bill of Material: Detailed bill of material with cost and availability data
 _• Component Design: Details the hardware and wiring of the integrated sensor and LCD setup, showing all major devices and associated interconnections._
 _• System Integration: Details regarding putting the components together, including resident applicable code and potential testing/bug issues that may occur._
 
-**Requirements**
+**Requirements**  
  _Name: Combination Temperature/Humidity Sensor Chip and LCD Integration to an Arduino Uno Microcontroller._
  _Purpose: To successfully integrate an OSEPP combination temperature and humidity sensor chip with an Arduino Uno Microcontroller and send the output to a LCD._
  _Inputs: Sensor chip data input signal to Arduino._
@@ -40,7 +39,7 @@ _• System Integration: Details regarding putting the components together, incl
  _Power: In terms of running power, 9VDC supply power to the Arduino board, and both the LCD and the combination sensor chip use board-supplied 5VDC. In terms of processing power, the Arduino Uno has an 8-Bit processor and operates at a frequency of 16 Mhz._
  _Physical Size/Weight: The assembly itself occupies a small footprint, no more than that of a single circuit array board. _
 
-**Specification**
+**Specification**  
 _ This specification is written for development of an integrated OSEPP combination temperature and humidity sensor with an auxiliary Parallax 2 X 16 LCD hosted by an Arduino Uno microcontroller._
  _The OSEPP combination sensor chip shall be 100% Arduino compatible, contain 3-pin power and signal (GND/VCC/Sig), utilize 3-5.5VDC power supply, and transmit an absolute minimum of 20 meters in distance with a 5K resistor with greater distances using an appropriately sized resistor._
  _The OSEPP combination sensor chip shall utilize a DHT11 sensing element with the following characteristics; 4-pin single row pin package, effective temperature sensing range of 0-50°C (32 to 122°F), effective humidity sensing range of 20-90%RH, temperature sensing accuracy of +/- 2°C, humidity sensing accuracy of +/- 5%RH, a minimum resolution of one measured unit, and minimum sensor response time of six seconds._
@@ -50,7 +49,7 @@ _ This specification is written for development of an integrated OSEPP combinati
  _The Parallax Serial LCD shall communicate with the microcontroller via a baud rate selectable single wire serial communication. The single wire serial communication shall include the following commands in the command set; screen on, screen off, backlight on, backlight off, cursor movements, line feed, form feed, carriage return and play note._
  _The Arduino Uno Microcontroller shall contain an ATmega328 Processor, operate at a 16MHz clock, utilize a 7-12 VDC power supply, utilize 14 configurable digital inputs/outputs, utilize 6 configurable analog inputs/outputs, and have onboard 32KB flash memory. The Microcontroller shall be capable of serial communication via transmit and receive pins integral to the main circuit board. The Microcontroller shall have onboard digital outputs capable of Pulse Width Modulation. _
 
-**Individual Components**
+**Individual Components**  
 
 
 
@@ -104,7 +103,21 @@ Software
 • The combination sensor sensing temperature in Celsius, the reading must be converted Fahrenheit in software. o Note, the resolution of the temperature sensor is one sensing unit, and once converted to Fahrenheit will be a non-whole number larger than one. This can lead to deceptive resolution appearing to be to a tenth of a degree, however, this is due to the conversion of the Celsius reading and not a true resolution.
 • When testing the combination sensor the serial monitor baud rate needs to match that of the serial monitor instantiation baud rate, otherwise garbled information will be output at the expected polling rate.
 
-References
-http://osepp.com/wp-content/uploads/2015/04/DHT11-Technical-Data-Sheet-Translated-Version.pdf
-http://learn.parallax.com/KickStart/27977
-https://www.arduino.cc/en/Main/ArduinoBoardUno 
+**References**  
+Wireless Link Set  
+- http://forum.hobbycomponents.com/viewtopic.php?f=25&t=1324
+- https://sites.google.com/site/summerfuelrobots/arduino-sensor-tutorials/rf-wireless-transmitter-receiver-module-433mhz-for-arduino
+- https://www.youtube.com/watch?v=cplAjvAAEDw
+- https://www.youtube.com/watch?v=8VoDT6ae768
+- https://www.youtube.com/watch?v=U839NZ78EOo
+- http://www.seeedstudio.com/depot/433mhz-rf-link-kit-p-127.html
+- http://www.airspayce.com/mikem/arduino/VirtualWire/
+- http://www.airspayce.com/mikem/arduino/RadioHead/  
+Combo Temp Sensor  
+- http://osepp.com/wp-content/uploads/2015/04/DHT11-Technical-Data-Sheet-Translated-Version.pdf  
+LCD  
+- http://learn.parallax.com/KickStart/27977  
+Arduino  
+- https://www.arduino.cc/en/Main/ArduinoBoardUno  
+Miscellaneous  
+- http://www.amazon.com/Fashion-Outlet-Portable-Rechargeable-Battery/dp/B00QE9E3CW ie=UTF8&fpl=fresh&redirect=true&ref_=s9_simh_gw_g469_i1_r
