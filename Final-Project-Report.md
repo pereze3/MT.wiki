@@ -48,58 +48,52 @@ _ This specification is written for development of an integrated OSEPP combinati
  _The Parallax Serial LCD shall be a 2 line 16 per line display, contain clear 40-pixel character support, provide command-via-serial backlight feature, provide eight user-definable custom characters, contain a built in piezospeaker, and have an adjustable baud rate selector._
  _The Parallax Serial LCD shall communicate with the microcontroller via a baud rate selectable single wire serial communication. The single wire serial communication shall include the following commands in the command set; screen on, screen off, backlight on, backlight off, cursor movements, line feed, form feed, carriage return and play note._
  _The Arduino Uno Microcontroller shall contain an ATmega328 Processor, operate at a 16MHz clock, utilize a 7-12 VDC power supply, utilize 14 configurable digital inputs/outputs, utilize 6 configurable analog inputs/outputs, and have onboard 32KB flash memory. The Microcontroller shall be capable of serial communication via transmit and receive pins integral to the main circuit board. The Microcontroller shall have onboard digital outputs capable of Pulse Width Modulation. _
-
+  
 **Individual Components**  
 ![](http://s31.postimg.org/nc3q24k8r/Picture1.png)
 ![](http://s31.postimg.org/xeii4uz5n/Picture2.png)
-
+  
 **Architecture**  
 ![](http://s31.postimg.org/kj5x4cuij/Picture3.png)  
 ![](http://s31.postimg.org/clg3gg6m3/Picture4.png)  
-
+  
 ![](http://s31.postimg.org/gf9jplny3/Picture5.png)  
-
+  
 **Bill of Material**  
 ![](http://s31.postimg.org/wh7hi8y9n/Picture6.png)  
 All parts appearing on the Bill of Material are available either through Amazon or MicroCenter.  
-
+  
 **Component Design** (Wiring Diagrams/Schematics)  
 ![](http://s31.postimg.org/ct8bqp6yj/Picture7.png)  
 ![](http://s31.postimg.org/4z7q5az5n/Picture8.png)  
-
+  
 **System Integration**  
-This section starts with a video demonstration of the final product for comprehensibility purposes. The content that follows the video demonstrates different aspects of system integration leading to the final product.  
- Final Test: Temp and Humidity Sensor with LCD Output ( Video Link here https://youtu.be/5WzdSsYUWKo )
-
-
-Putting the Components Together: The Physical Board Setup
-
-
-Putting the Components Together: The Software Setup
- 
-
-Putting the Components Together: The Software Setup
-
-
-Putting the Components Together: The Software Setup
-
-
-Preliminary Testing: Validating the Combination Sensor Data
-
-
-Testing: Observations and Watch List Items
+_This section starts with a video demonstration of the final product for comprehensibility purposes. The content that follows the video demonstrates different aspects of system integration leading to the final product.  _
+ _Final Test: Temp and Humidity Sensor with LCD Output ( Video Link here https://youtu.be/5WzdSsYUWKo )_
+  
+**Putting the Components Together: The Physical Board Setup**  
+  
+**Putting the Components Together: The Software Setup**  
+  
+**Putting the Components Together: The Software Setup**
+  
+**Putting the Components Together: The Software Setup**
+  
+**Preliminary Testing: Validating the Combination Sensor Data**
+  
+**Testing: Observations and Watch List Items**
  Overall the compilation of all associated hardware and software for this embedded system did not pose insurmountable hurdles, however, there are a number of small attention items that need to be disclosed; 
-
-Hardware 
+  
+**Hardware**  
 • A 4.7K Ohm resistor is required between the positive power terminal and the signal terminal of the combination sensor. This is required to protect the chip and to read the signal properly.
 • Caution should be exercised when working on a live power source to the combination sensor, the signal pin should not have power applied to if before the power pins of the sensor are energized, this can damage the sensor. A 100nF capacitor is recommended if the sensor is to be interacted with in this manner.
 • Caution should be exercised when working on a live power source and signaling to the LCD, the signal pin should not be signaled to before the power pins of the sensor are energized, this can damage the display.
 • Current draw of the LCD is 20mA when the backlight is turned off, and 80mA when the backlight is turned on, this needs to be considered when there is higher load on the board 5 VDC output.
-
-Software 
+  
+**Software**  
 • The combination sensor sensing temperature in Celsius, the reading must be converted Fahrenheit in software. o Note, the resolution of the temperature sensor is one sensing unit, and once converted to Fahrenheit will be a non-whole number larger than one. This can lead to deceptive resolution appearing to be to a tenth of a degree, however, this is due to the conversion of the Celsius reading and not a true resolution.
 • When testing the combination sensor the serial monitor baud rate needs to match that of the serial monitor instantiation baud rate, otherwise garbled information will be output at the expected polling rate.
-
+  
 **References**  
 Wireless Link Set  
 - http://forum.hobbycomponents.com/viewtopic.php?f=25&t=1324
