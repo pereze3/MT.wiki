@@ -1,4 +1,4 @@
-**Final Report**  
+**Final Project Report**  
 04/25/16
 
 **ECE 387 – Final Project**  
@@ -50,7 +50,7 @@ _ This specification is written for development of an integrated OSEPP combinati
  _The Arduino Uno Microcontroller shall contain an ATmega328 Processor, operate at a 16MHz clock, utilize a 7-12 VDC power supply, utilize 14 configurable digital inputs/outputs, utilize 6 configurable analog inputs/outputs, and have onboard 32KB flash memory. The Microcontroller shall be capable of serial communication via transmit and receive pins integral to the main circuit board. The Microcontroller shall have onboard digital outputs capable of Pulse Width Modulation. _
 
 **Individual Components**  
-
+http://s31.postimg.org/nc3q24k8r/Picture1.png
 
 
 
