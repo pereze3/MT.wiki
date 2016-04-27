@@ -3,9 +3,9 @@
   
 **ECE 387 – Final Project**  
 **Arduino Uno based Wireless Transmitter/Receiver Embedded System**
-- (2) Arduino Uno Microcontroller
-- MX-FS-03V/MX-05V 433 Mhz RF Transmitter Link Kit- OSEPP Temperature/Humidity Sensor
-- Parallax Liquid Crystal Display
+- (2) Arduino Uno Microcontroller
+- MX-FS-03V/MX-05V 433 Mhz RF Transmitter Link Kit- OSEPP Temperature/Humidity Sensor
+- Parallax Liquid Crystal Display
   
 **Contents**
 - Report Statement
@@ -89,23 +89,22 @@ _This section starts with a video demonstration of the final product for compreh
 **Putting the Components Together: The Software Setup**
   
   
-**Preliminary Testing: Validating the Combination Sensor Data**
-  
-  
 **Testing: Observations and Watch List Items**
  Overall the compilation of all associated hardware and software for this embedded system did not pose insurmountable hurdles, however, there are a number of small attention items that need to be disclosed; 
   
   
-**Hardware**  
-• A 4.7K Ohm resistor is required between the positive power terminal and the signal terminal of the combination sensor. This is required to protect the chip and to read the signal properly.
-• Caution should be exercised when working on a live power source to the combination sensor, the signal pin should not have power applied to if before the power pins of the sensor are energized, this can damage the sensor. A 100nF capacitor is recommended if the sensor is to be interacted with in this manner.
-• Caution should be exercised when working on a live power source and signaling to the LCD, the signal pin should not be signaled to before the power pins of the sensor are energized, this can damage the display.
-• Current draw of the LCD is 20mA when the backlight is turned off, and 80mA when the backlight is turned on, this needs to be considered when there is higher load on the board 5 VDC output.
+**Hardware Observations and Notes**  
+- A 4.7K Ohm resistor is required between the positive power terminal and the signal terminal of the combination sensor. This is required to protect the chip and to read the signal properly.
+- Caution should be exercised when working on a live power source to the combination sensor, the signal pin should not have power applied to if before the power pins of the sensor are energized, this can damage the sensor. A 100nF capacitor is recommended if the sensor is to be interacted with in this manner.
+- Caution should be exercised when working on a live power source and signaling to the LCD, the signal pin should not be signaled to before the power pins of the sensor are energized, this can damage the display.
+- Current draw of the LCD is 20mA when the backlight is turned off, and 80mA when the backlight is turned on, this needs to be considered when there is higher load on the board 5 VDC output.
+- Though no resistor is need on either the Transmitter or the Receiver module, caution needs to be exercised when working with the supply voltage and signal cabling. The supply voltage on the Receiver may be board supplied at 3VDC to 5VDC, however, to maximize the range of the Transmitter and thus the communication range overall, the Transmitter should be provide with voltage on the higher side of the operating range of 3VDC to 12VDC. This can be accomplished by paralleling power that serves the Transmitter Arduino.
   
   
-**Software**  
-• The combination sensor sensing temperature in Celsius, the reading must be converted Fahrenheit in software. o Note, the resolution of the temperature sensor is one sensing unit, and once converted to Fahrenheit will be a non-whole number larger than one. This can lead to deceptive resolution appearing to be to a tenth of a degree, however, this is due to the conversion of the Celsius reading and not a true resolution.
-• When testing the combination sensor the serial monitor baud rate needs to match that of the serial monitor instantiation baud rate, otherwise garbled information will be output at the expected polling rate.
+**Software Observations and Notes**  
+- The combination sensor sensing temperature in Celsius, the reading must be converted Fahrenheit in software. o Note, the resolution of the temperature sensor is one sensing unit, and once converted to Fahrenheit will be a non-whole number larger than one. This can lead to deceptive resolution appearing to be to a tenth of a degree, however, this is due to the conversion of the Celsius reading and not a true resolution.
+- When testing the combination sensor the serial monitor baud rate needs to match that of the serial monitor instantiation baud rate, otherwise garbled information will be output at the expected polling rate.
+- The combination sensor outputs a double type variable, and this needs to ultimately be converted to a const char* for transmission through the transmitter to the receiver, this entails adding additional methods and requires sensitivity to the manner in which the methods are called as well as the anticipated data being sent.  
   
   
 **References**  
