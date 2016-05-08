@@ -1,5 +1,8 @@
 *** I will be pursuing this group project alone
 
+**PIVOT**  
+**TO ADD VALUE TO THIS PROJECT, FOUR TACTILE PUSHBUTTONS WERE ADDED TO CREATE AN INTERACTIVE MENU FOR THE USER TO CONFIGURE ALARM PARAMETERS. THE CO2 SENSOR WAS REDUNDANT OF EFFORTS ON THE OTHER TWO SENSORS, DID NOT ADD VALUE, AND WAS DELETED.**
+
 Abstract
 - This is a Humanitarian engineering focused project.
 - It is intended to assist low socioeconomic public schools monitor IAQ (Indoor Air Quality) conditions to help students do better while in class (particularly in test taking conditions).
